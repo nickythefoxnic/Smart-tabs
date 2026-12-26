@@ -2,6 +2,8 @@
 
 Smart Tabs is an independent Chrome extension for organizing Claude and ChatGPT project tabs with Chrome tab groups.
 
+[Install Smart Tabs from the Chrome Web Store](https://chromewebstore.google.com/detail/smart-tabs/ghieeejlmjgceklkdfidcphjegobagfj)
+
 ## Current release candidate
 
 Version 6.39.0. This repository update publishes the active source and English documentation for the Smart Tabs release candidate.
