@@ -26,3 +26,7 @@ This release candidate has passed Manifest/reference, JavaScript syntax, checksu
 ## Relationship to Claude and ChatGPT
 
 Smart Tabs is independent and is not affiliated with, endorsed by, or produced by Anthropic or OpenAI.
+
+## Support the project
+
+Smart Tabs is free to use. If it makes your workflow easier, you can optionally [support its development on Ko-fi](https://ko-fi.com/nickythefox). Supporting the project is entirely optional and is not required to use the current extension.
